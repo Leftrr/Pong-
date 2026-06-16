@@ -1,2 +1,2 @@
-# Pong-
-Here you can get a recreation of pong receiving constant upgrades
+# Changelog
+v1.0 the game is finally uploaded
